@@ -71,8 +71,8 @@ fn draw_list(frame: &mut Frame, app: &mut App, area: Rect) {
     if app.focus == Focus::List {
         block = block.title_bottom("? keys");
     }
-    // A conversation takes two lines, so half the pane holds a quarter of its
-    // lines in conversations.
+    // Each conversation draws two lines, so half a pane of conversations is a
+    // quarter of the pane's height.
     app.list_page = (usize::from(block.inner(area).height) / 4).max(1);
     let list = List::new(items)
         .block(block)

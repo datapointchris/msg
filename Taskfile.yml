@@ -37,7 +37,7 @@ tasks:
       - cargo fmt
 
   install:
-    desc: Install a release build of msg where the released binary lives
+    desc: Install a release build of msg into ~/.local/bin
     cmds:
       - cargo build --release --locked
       - mkdir -p "{{.INSTALL_DIR}}"

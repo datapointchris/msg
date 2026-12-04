@@ -138,7 +138,7 @@ task format    # cargo fmt
 task install   # a release build into ~/.local/bin
 ```
 
-`task --list` shows every task beside what it runs.
+`task --list` shows every task with its description.
 
 `Cargo.toml` carries `version = "0.0.0"` deliberately, and it is never bumped in git. The release
 build checks out the tag and sets the version in that working tree before building. Only a released
